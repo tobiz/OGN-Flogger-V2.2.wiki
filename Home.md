@@ -6,7 +6,7 @@ OGN-Flogger is a Python APRS/OGN program to log flight times, duration and maxim
 ## Screen Shots
 ### General
 Once a change has been made to any of the fields in any tab click the green "Update" button to make the change, or the red "Cancel" button if the change is to not take effect.
-To run the app click the "Run" menu item at the top of the screen and click "Run" or "Stop" as required.  Once "Run" has been clicked the app runs until sunset (really, dusk) when it stops logging data and starts its analysis process, this takes a few seconds depending on the power of the machine on which it is run.
+To run the app click the "Run" menu item at the top of the screen and click "Start" or "Stop" as required.  Once "Run" has been clicked the app runs until sunset (really, dusk) when it stops logging data and starts its analysis process, this takes a few seconds depending on the power of the machine on which it is run.
 To exit the app click the menu "File" item and click the "Quit" drop down button.
 
 
