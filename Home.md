@@ -14,6 +14,9 @@ This specifies the home or base airfield from which glider launches data is to c
 
 [[https://github.com/tobiz/OGN-Flogger-V2.2/blob/master/img/20190109_114302_Flogger_Airfield_Data.jpg]] 
 
+### Flight Config Tab
+
+
 ### Fleet List Tab
 This specifies the gliders, tugs etc which are part of the club fleet and for which flight data is to be logged. Aircraft can be added and removed from the list using the "Add Aircraft to Fleet" box. Each aircraft must be given a unique number in a designated range: 0-99 for gliders; 100-199 for tugs; 200-299 for motor gliders; 300-399 for anything else, eg helicopters etc. This coding is just to enable the system to determine which are gliders and tugs.
 
