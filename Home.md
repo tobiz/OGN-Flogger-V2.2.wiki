@@ -11,7 +11,7 @@ To exit the app click the menu "File" item and click the "Quit" drop down button
 
 
 ### APRS Setup Tab
-This specifies how to access the APRS server to receive the FLARM data and which FLARM base stations to receive the data from.  Most of the fields should not be changed except for the APRS Username and Passcode. Hover the mouse over these fields to find out how to setup an account to access the APRS server: **THESE FIELDS MUST BE CHANGED**.
+This specifies how to access the APRS server to receive the FLARM data and which FLARM base stations to receive the data from.  Most of the fields should not be changed except for the APRS Username and Passcode and the FLARM Base Station list. If you have one at your own airfield this is a good first choice, the more there are the better the results in particular the tracks will have more points and hence be more accurate. Hover the mouse over these fields to find out how to setup an account to access the APRS server: **THESE FIELDS MUST BE CHANGED**.
 
 [[https://github.com/tobiz/OGN-Flogger-V2.2/blob/master/img/20190109_114157_Flogger_APRS_Setup.jpg]] 
 
