@@ -9,7 +9,7 @@ This specified how the access the APRS server to receive the FLARM data and whic
 
 ![APRS Setup Tab](https://github.com/tobiz/OGN-Flogger-V2.2/master/img/20190109_114157_Flogger_APRS_Setup.jpg)
 ![APRS Setup Tab](https://github.com/tobiz/OGN-Flogger-V2.2/master/img/20190109_114157_Flogger_APRS_Setup.jpg)
-[[blob/master/img/20190109_114157_Flogger_APRS_Setup.jpg]] 
+[[https://github.com/tobiz/OGN-Flogger-V2.2/blob/master/img/20190109_114157_Flogger_APRS_Setup.jpg]] 
 
 
 # Installation
