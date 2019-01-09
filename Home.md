@@ -22,7 +22,7 @@ This specifies the home or base airfield from which glider launches data is to c
 
 ### Flight Config Tab
 
-Image TBS
+[[https://github.com/tobiz/OGN-Flogger-V2.2/blob/master/img/20190109_114407_Flogger_Flight_Config.jpg]] 
 
 
 ### Fleet List Tab
