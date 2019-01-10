@@ -43,6 +43,29 @@ This section specifies data used to setup and control the application and should
 
 
 # Installation
-TBS
+## The Simple way
+The simple way to install OGN-Flogger is to download the source code from the github website onto your machine, make sure you have the Python programming language installed (this might not standard in Microsoft Windows but is in all Linux systems and its derivatives - not sure about Android). The you need to install a set of Python programs used by OGN-Flogger.  These include:
+* gpxpy
+* aerofiles
+* certifi
+* matplotlib
+* aprslib
+* pytz
+* geopy
+* requests
+* configobj
+* geocoder
+* mplleaflet
+* LatLon
+* PyQt4
+* pyephem
+* parse
+* adhocracy_pysqlite
+This can be done by running the program pip, eg: pip install gpxpy etc.
+
+You will also need to install the application sqlite3 and python-pysqlite2. Sqlite3  is not a Python program and can't be installed by pip but python-pysqlite2 can.
+
+Having got this far goto the folder "src" in the downloaded code and execute "python flogger_gui.py".  If everything is ok the program will run, more than likely to won't run but will say some modules are missing, it will tell you which ones.  Keep running "python flogger_gui.py" until none of the missing modules appear and the screen shown in this wiki will appear. Fill in the fields with your values and select "Run->Start from the top level menu bar.
+
 
 
