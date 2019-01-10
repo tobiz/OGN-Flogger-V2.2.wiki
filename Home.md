@@ -65,7 +65,15 @@ This can be done by running the program pip, eg: pip install gpxpy etc.
 
 You will also need to install the application sqlite3 and python-pysqlite2. Sqlite3  is not a Python program and can't be installed by pip but python-pysqlite2 can.
 
-Having got this far goto the folder "src" in the downloaded code and execute "python flogger_gui.py".  If everything is ok the program will run, more than likely to won't run but will say some modules are missing, it will tell you which ones.  Keep running "python flogger_gui.py" until none of the missing modules appear and the screen shown in this wiki will appear. Fill in the fields with your values and select "Run->Start from the top level menu bar.
+Having got this far goto the folder "src" in the downloaded code and execute "python flogger_gui.py".  If everything is ok the program will run, more than likely it won't run but will say some modules are missing, it will tell you which ones.  Keep running "python flogger_gui.py" until none of the missing module messages appear and the screen shown in this wiki will appear. Fill in the fields with your values and select "Run->Start from the top level menu bar.
+
+## The Developers way
+Firstly install the Integrated Development Environment (IDE) "Eclipse".  Add to Eclipse the PlugIns for PyDev and Git. Then clone OGN-Flogger from the github website as a new Project.  You will need to install the additional programs on your machine as mentioned above. Now you can run src->flogger_gui.py by selecting "Run as"->"Python Run" from the Eclipse menus.  If it fails with missing modules repeat as above.
+
+The advantage of this method is that you can join in the development of OGN-Flogger, find bugs and suggest how to fix them, propose enhancement etc.
+
+## The Really Simple Way
+The really simple method requires that the whole package has been built as a single executable using pyinstaller and the resultant package is on the OGN-Flogger website.  Whilst this has been done and tested on both Linux and Windows machines the result has the minor drawback that the facility to present the flight tracks on a map doesn't work; this is due to an issue with the pyinstaller system and as yet a solution has not been found, until it is OGN-FLogger will not be available in this format.
 
 
 
