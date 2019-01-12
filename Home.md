@@ -63,7 +63,7 @@ The simple way to install OGN-Flogger is to download the source code from the gi
 * adhocracy_pysqlite
 This can be done by running the program pip, eg: pip install gpxpy etc.
 
-You will also need to install the application sqlite3 and python-pysqlite2. Sqlite3  is not a Python program and can't be installed by pip but python-pysqlite2 can.
+You will also need to install the application sqlite3 and python-pysqlite2. Sqlite3  is not a Python program and can't be installed by pip but python-pysqlite2 can; sqlite3 should be installed by the method applicable to your operating system.
 
 Having got this far goto the folder "src" in the downloaded code and execute "python flogger_gui.py".  If everything is ok the program will run, more than likely it won't run but will say some modules are missing, it will tell you which ones.  Keep running "python flogger_gui.py" until none of the missing module messages appear and the screen shown in this wiki will appear. Fill in the fields with your values and select "Run->Start from the top level menu bar.
 
