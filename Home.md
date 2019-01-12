@@ -44,7 +44,7 @@ This section specifies data used to setup and control the application and should
 
 # Installation
 ## The Simple way
-The simple way to install OGN-Flogger is to download the source code from the github website onto your machine, make sure you have the Python programming language installed (this might not standard in Microsoft Windows but is in all Linux systems and its derivatives - not sure about Android). The you need to install a set of Python programs used by OGN-Flogger.  These include:
+The simple way to install OGN-Flogger is to download the source code from the github website onto your machine, make sure you have the Python programming language installed (this might not standard in Microsoft Windows but is in all Linux systems and its derivatives - not sure about Android). You then need to install a set of Python programs used by OGN-Flogger.  These include:
 * gpxpy
 * aerofiles
 * certifi
