@@ -38,8 +38,8 @@ This section specifies data used to setup and control the application and should
 [[https://github.com/tobiz/OGN-Flogger-V2.2/blob/master/img/20190109_114453_Flogger_Advanced.jpg]] 
 
 ## Flight Logs
-TBS. At the moment I'm wait for a day's flying which gives a good set of results; none so far.
-
+First example, more to follow showing winch launches, motor gliders etc.
+[[https://github.com/tobiz/OGN-Flogger-V2.2/blob/master/img/20190114_184722_Flogger_Flight_Logs.jpg]]
 
 
 
