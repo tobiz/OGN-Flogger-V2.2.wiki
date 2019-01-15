@@ -48,6 +48,7 @@ This is the result of double clicking the first row of the above table, the trac
 
 
 # Installation
+At the moment there is no really simple way to install this software, you can't just go to a website, double click and it's done.  This is due to a number of technical reasons and it is the ultimate intention that this is possible.  So for now the following methods are offered.
 ## The Simple way
 The simple way to install OGN-Flogger is to download the source code from the github website onto your machine, make sure you have the Python programming language installed (this might not standard in Microsoft Windows but is in all Linux systems and its derivatives - not sure about Android). You then need to install a set of Python programs used by OGN-Flogger.  These include:
 * gpxpy
