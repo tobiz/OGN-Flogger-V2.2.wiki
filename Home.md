@@ -41,6 +41,10 @@ This section specifies data used to setup and control the application and should
 First example, more to follow showing winch launches, motor gliders etc.
 [[https://github.com/tobiz/OGN-Flogger-V2.2/blob/master/img/20190114_184722_Flogger_Flight_Logs.jpg]]
 
+## Flight Track Maps
+This is the result of double clicking the first row of the above table, the track of the flight taking off at 14:01:52.
+https://github.com/tobiz/OGN-Flogger-V2.2/blob/master/img/20190114_220032%20Flogger_Track-1.jpg
+
 
 
 # Installation
