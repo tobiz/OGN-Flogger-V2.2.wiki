@@ -33,7 +33,7 @@ This specifies the gliders, tugs etc which are part of the club fleet and for wh
 [[https://github.com/tobiz/OGN-Flogger-V2.2/blob/master/img/20190117_103626_Flogger_Fleet_list.jpg]]
 
 
-### 1.1.6 Advance Tab
+### 1.1.6 Advanced Tab
 This section specifies data used to setup and control the application and should not be changed.
 
 [[https://github.com/tobiz/OGN-Flogger-V2.2/blob/master/img/20190109_114453_Flogger_Advanced.jpg]] 
