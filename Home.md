@@ -38,7 +38,7 @@ This section specifies data used to setup and control the application and should
 
 [[https://github.com/tobiz/OGN-Flogger-V2.2/blob/master/img/20190109_114453_Flogger_Advanced.jpg]] 
 
-### 1.1.7 Advance Tab
+### 1.1.7 Flight Logs Tab
 First example, more to follow showing winch launches, motor gliders etc. If you check the results with Ktrax Logbook, the results are the same except OGN-Flogger integrates the tug flights to gliders.
 [[https://github.com/tobiz/OGN-Flogger-V2.2/blob/master/img/20190114_184722_Flogger_Flight_Logs.jpg]]
 
