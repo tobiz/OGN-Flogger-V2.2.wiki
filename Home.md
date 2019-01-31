@@ -75,6 +75,7 @@ You will also need to install the application sqlite3 and python-pysqlite2. Sqli
 
 You will also need to install "pyrcc4" and "PyQt4".  These are used by OGN-Flogger to create the UI. To install pyrcc4 and PyQt4 see  
 [https://splinter.readthedocs.io/en/latest/drivers/installing_pyqt.html](https://splinter.readthedocs.io/en/latest/drivers/installing_pyqt.html).
+
 If you're using Ubuntu (or maybe a derivative) then pyrcc4 can be found here: [http://manpages.ubuntu.com/manpages/bionic/man1/pyrcc4.1.html](http://manpages.ubuntu.com/manpages/bionic/man1/pyrcc4.1.html).
 
 Having got this far goto the folder "src" in the downloaded code and execute "python flogger_gui.py".  On Linux based systems this should be done from a console terminal window by the command line.  On Windows this is not so obvious since it is a more graphically orientated OS; to do this select "Run", type in "cmd" and a window will come up into which type "python flogger_gui.py".  For both operating systems if you just double click on "flogger-gui.py" if it fails to run you won't be able to see what the problem is.  If everything is ok the program will run, more than likely it won't run but will say some modules are missing, it will tell you which ones.  Keep running "python flogger_gui.py" until none of the missing module messages appear and the screen shown in this wiki will appear. Fill in the fields with your values and select "Run->Start from the top level menu bar.
