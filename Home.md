@@ -40,7 +40,7 @@ This section specifies data used to setup and control the application and should
 
 ### 1.1.7 Flight Logs Tab
 First example, more to follow showing winch launches, motor gliders etc. If you check the results with Ktrax Logbook, the results are the same except OGN-Flogger integrates the tug flights to gliders.
-[[https://github.com/tobiz/OGN-Flogger-V2.2/blob/master/img/20190114_184722_Flogger_Flight_Logs.jpg]]
+[[https://github.com/tobiz/OGN-Flogger-V2.2/blob/master/img/20190206_165744_Flogger_Flight_Logs_01.jpg]]
 
 ### 1.1.8 Flight Track Maps
 This is the result of double clicking the first row of the above table, the track of the flight taking off at 14:01:52.
