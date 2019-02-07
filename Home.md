@@ -43,7 +43,7 @@ First example, more to follow showing winch launches, motor gliders etc. If you 
 [[https://github.com/tobiz/OGN-Flogger-V2.2/blob/master/img/20190206_165744_Flogger_Flight_Logs_01.jpg]]
 
 ### 1.1.8 Flight Track Maps
-This is an example of double clicking a row of a above table similar to the one above.
+This is an example of double clicking a row of a table similar to the one above.
 
 [[https://github.com/tobiz/OGN-Flogger-V2.2/blob/master/img/20190114_220032_Flogger_Track-1.jpg]]
 
