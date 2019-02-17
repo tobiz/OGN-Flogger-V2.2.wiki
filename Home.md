@@ -1,6 +1,19 @@
 Welcome to the OGN-Flogger-V2.2 wiki!
 
 OGN-Flogger is a Python APRS/OGN program to log flight times, duration and maximum heights achieved.
+# 0. Objectives
+The objectives of OGN-Flogger are to provide a fully automated glider flight duration and flight costing application using Flarm data.
+The flight log data should include:
+* Start and end time
+* Duration
+* Maximum altitude achieved
+* Whether winch or aero tow launch
+* If aero tow launch then the release height and registration of the towing aircraft
+* A map showing the track of a flight
+* If the flight lands out then the landing coordinates to be emailed to a designated recipient
+* The daily flight log data to be capable of being emailed to a designated recipient
+* The cost of each flight to be computed according to a user defined set of flight charging plans
+
 
 # 1. Functionality
 ## 1.1 Screen Shots
